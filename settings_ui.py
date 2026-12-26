@@ -47,7 +47,7 @@ def open_settings(module) -> None:
 
     g2 = tk.LabelFrame(root, text=" 干净副本文件名 ", font=f_bold, bg="white", fg=ink, padx=14, pady=10)
     g2.pack(fill="x", padx=20, pady=8)
-    tk.Label(g2, text="在原图同目录生成，例如 DSC02068_clean.JPG；后缀：",
+    tk.Label(g2, text="在原图同目录生成，例如 DSC00001_clean.JPG；后缀：",
              font=f_sub, fg=sub, bg="white").pack(side="left")
     suffix_var = tk.StringVar(value=cfg.get("out_suffix", "_clean"))
     tk.Entry(g2, textvariable=suffix_var, width=12, font=f_body, relief="solid", bd=1).pack(side="left", padx=6)
