@@ -1,0 +1,11 @@
+{
+  "categories": {
+    "gps": true,
+    "device": true,
+    "time": true,
+    "author": true,
+    "xmp": true,
+    "comment": true
+  },
+  "out_suffix": "_clean"
+}
